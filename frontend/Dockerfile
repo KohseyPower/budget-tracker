@@ -5,7 +5,7 @@ COPY package.json yarn.lock ./
 COPY . .
 RUN yarn install
 
-ENV VITE_FASTAPI_URL=/api
+ENV VITE_FASTAPI_URL=/app/anas/api
 
 RUN yarn build
 
